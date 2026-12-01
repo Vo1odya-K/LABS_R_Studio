@@ -1,0 +1,3 @@
+term,estimate,conf.low,conf.high,p.value,expected_direction,observed_direction,direction_confirmed,hypothesis_supported
+milage_10k,-3203.5430575439837,-4426.848756437005,-1980.237358650962,2.997939469698549e-7,Negative,Negative,TRUE,TRUE
+year_centered,917.3513718113306,-286.3660290417042,2121.0687726643655,0.13520800902688868,Positive,Positive,TRUE,FALSE

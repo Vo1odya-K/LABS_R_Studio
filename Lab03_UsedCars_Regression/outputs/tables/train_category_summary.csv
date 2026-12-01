@@ -1,0 +1,5 @@
+variable,categories,min_count,max_count,categories_below_10,observations_in_rare_categories
+accident,3,90,2335,0,0
+brand,57,1,308,18,58
+clean_title,2,475,2732,0,0
+fuel_type,6,31,2641,0,0

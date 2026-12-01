@@ -1,0 +1,2 @@
+observations,mean_residual,median_residual,sd_residual,min_residual,max_residual,q1,q3,positive_residuals,negative_residuals,large_standardized_residuals
+3207,7.024794089461774e-10,-4968.634533874725,75899.42328616272,-181179.2780887758,2792666.058412314,-15585.908193965155,7790.743869248747,1249,1958,16

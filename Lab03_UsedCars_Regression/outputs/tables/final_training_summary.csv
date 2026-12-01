@@ -1,0 +1,2 @@
+model,training_observations,coefficients,model_rank,aliased_coefficients,r_squared_log_scale,adjusted_r_squared_log_scale
+M2_improved,3207,52,52,0,0.7384027025054429,0.7341740298676545

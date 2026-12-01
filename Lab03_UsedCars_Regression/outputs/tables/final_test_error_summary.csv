@@ -1,0 +1,2 @@
+observations,mean_residual,median_residual,sd_residual,median_absolute_error,q90_absolute_error,q95_absolute_error,max_absolute_error,underestimated,overestimated,exact_predictions,underestimated_percent,overestimated_percent
+802,3797.3986432785655,38.09839760936211,31443.5121891998,7083.173319051166,28205.340985237865,40698.72339870287,501405.2368919128,406,396,0,50.62344139650873,49.37655860349127

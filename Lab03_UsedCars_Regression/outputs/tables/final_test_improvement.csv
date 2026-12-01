@@ -1,0 +1,2 @@
+selected_model,reference_model,mae_reduction_usd,mae_improvement_percent,rmse_reduction_usd,rmse_improvement_percent
+M2_improved,M0_median,9375.378814533495,40.41300738751294,12305.205173682647,27.993272230706285

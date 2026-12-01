@@ -1,0 +1,5 @@
+model,folds,observations,missing_mae,missing_rmse
+M0_mean,5,5,0,0
+M0_median,5,5,0,0
+M1_linear,5,5,0,0
+M2_improved,5,5,0,0

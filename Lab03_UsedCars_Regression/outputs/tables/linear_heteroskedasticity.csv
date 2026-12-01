@@ -1,0 +1,2 @@
+test,statistic,df,p_value,reject_null
+studentized Breusch-Pagan test,128.79719180668093,45,5.217970232632766e-10,TRUE

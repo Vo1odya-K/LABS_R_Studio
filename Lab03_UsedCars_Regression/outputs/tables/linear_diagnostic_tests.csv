@@ -1,0 +1,4 @@
+test,statistic,p_value,reject_null
+studentized Breusch-Pagan test,128.79719180668093,5.217970232632766e-10,TRUE
+Shapiro-Wilk normality test,0.2504345738306796,4.466189569225221e-78,TRUE
+RESET test,85.83256864752342,5.023021803186256e-37,TRUE

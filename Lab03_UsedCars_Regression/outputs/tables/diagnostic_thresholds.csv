@@ -1,0 +1,4 @@
+indicator,threshold
+Standardized residual,3
+Leverage,0.028687246647957593
+Cook's distance,0.0012472715933894605

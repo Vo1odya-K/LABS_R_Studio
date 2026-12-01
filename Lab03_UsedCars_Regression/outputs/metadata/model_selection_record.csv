@@ -1,0 +1,2 @@
+selected_model,selected_baseline,primary_metric,secondary_metric,cv_folds,seed,spline_df,rare_category_threshold,selected_cv_mae,selected_cv_rmse,baseline_cv_mae,baseline_cv_rmse,selection_method,test_used_for_selection
+M2_improved,M0_median,MAE,RMSE,5,42,4,0.005,16684.27452011156,69458.12544218298,28006.587105914143,82694.4654892583,Minimum mean MAE across 5-fold CV,FALSE

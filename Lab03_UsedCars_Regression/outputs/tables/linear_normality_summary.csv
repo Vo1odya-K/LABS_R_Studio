@@ -1,0 +1,2 @@
+test,statistic,p_value,reject_null
+Shapiro-Wilk normality test,0.2504345738306796,4.466189569225221e-78,TRUE

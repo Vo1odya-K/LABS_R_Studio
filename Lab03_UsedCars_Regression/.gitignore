@@ -1,0 +1,42 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# R environment
+.Renviron
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Quarto temporary files
+.quarto/
+**/.quarto/
+*_cache/
+*.knit.md
+*.utf8.md
+reports/report.typ
+
+# Editors
+.vscode/
+.idea/
+.positron/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak

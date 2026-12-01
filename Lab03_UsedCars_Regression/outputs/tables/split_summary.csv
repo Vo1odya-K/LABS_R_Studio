@@ -1,0 +1,4 @@
+dataset,observations,percentage
+Full dataset,4009,100
+Training set,3207,80
+Test set,802,20

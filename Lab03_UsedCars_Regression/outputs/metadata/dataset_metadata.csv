@@ -1,0 +1,2 @@
+dataset,source,license,version,observations,variables,raw_md5,processed_md5,r_version
+Used Car Price Prediction Dataset,https://www.kaggle.com/datasets/taeefnajib/used-car-price-prediction-dataset,CC BY 4.0,Local snapshot from Lab02,4009,12,382ded74930eac3a22574e2de74c9325,354aeb10a9914b02385cd497de0809c6,4.6.1

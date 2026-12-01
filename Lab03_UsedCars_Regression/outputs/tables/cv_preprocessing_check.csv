@@ -1,0 +1,6 @@
+fold,training_observations,validation_observations,variables,training_missing,validation_missing,same_columns,rows_preserved,all_numeric
+Fold1,2565,642,47,0,0,TRUE,TRUE,TRUE
+Fold2,2565,642,46,0,0,TRUE,TRUE,TRUE
+Fold3,2566,641,46,0,0,TRUE,TRUE,TRUE
+Fold4,2566,641,46,0,0,TRUE,TRUE,TRUE
+Fold5,2566,641,45,0,0,TRUE,TRUE,TRUE

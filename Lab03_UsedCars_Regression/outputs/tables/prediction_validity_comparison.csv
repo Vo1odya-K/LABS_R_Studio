@@ -1,0 +1,3 @@
+model,observations,negative_predictions,min_prediction,max_prediction,negative_percentage
+M1_linear,3207,225,-82821.95217296308,322209.0502737386,7.015902712815715
+M2_improved,3207,0,4525.720158048273,436407.542716998,0
