@@ -1,0 +1,29 @@
+part,term,statistic,M1,M2,M3
+estimates,(Intercept),estimate,-11671.69***,-11936.56***,-1499.42**
+estimates,(Intercept),({std.error}),(988.32),(1051.11),(527.18)
+estimates,age,estimate,259.43***,256.76***,263.56***
+estimates,age,({std.error}),(11.96),(11.98),(9.64)
+estimates,bmi,estimate,322.64***,339.25***,
+estimates,bmi,({std.error}),(29.99),(31.88),
+estimates,smokeryes,estimate,23822.18***,23847.33***,23833.92***
+estimates,smokeryes,({std.error}),(572.95),(578.12),(378.19)
+estimates,sexmale,estimate,,-129.48,-498.94
+estimates,sexmale,({std.error}),,(335.22),(267.68)
+estimates,children,estimate,,474.82***,515.96***
+estimates,children,({std.error}),,(131.07),(103.57)
+estimates,regionnorthwest,estimate,,-349.23,-583.03
+estimates,regionnorthwest,({std.error}),,(487.37),(405.88)
+estimates,regionsoutheast,estimate,,-1035.27*,-1210.29**
+estimates,regionsoutheast,({std.error}),,(503.43),(402.17)
+estimates,regionsouthwest,estimate,,-960.08*,-1231.12***
+estimates,regionsouthwest,({std.error}),,(463.01),(371.61)
+estimates,bmi_centered,estimate,,,23.58
+estimates,bmi_centered,({std.error}),,,(22.59)
+estimates,bmi_centered × smokeryes,estimate,,,1443.07***
+estimates,bmi_centered × smokeryes,({std.error}),,,(63.29)
+gof,Num.Obs.,,1337,1337,1337
+gof,R2,,0.747,0.751,0.841
+gof,R2 Adj.,,0.747,0.749,0.840
+gof,RMSE,,6085.34,6043.85,4830.04
+gof,AIC,,27104.5,27096.2,26498.7
+gof,BIC,,27130.5,27148.2,26555.9

@@ -1,0 +1,4 @@
+model,statistic,p.value,decision
+M1,65.59547919002415,6.765054750595317e-28,Potential misspecification
+M2,60.970460310522085,4.6617418201223426e-26,Potential misspecification
+M3,6.5578252555100605,0.0014654671648708466,Potential misspecification

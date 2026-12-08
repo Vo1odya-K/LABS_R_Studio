@@ -1,0 +1,19 @@
+metric,value
+Sample size,1337
+Mean charges,13279.121486655946
+Median charges,9386.1613
+Charges skewness,1.5136902413349014
+Log charges skewness,-0.08973781209745355
+Age Pearson correlation,0.2983082125097864
+BMI Pearson correlation,0.19840083122624932
+Smoker Pearson correlation,0.7872343672800317
+Mean charges non-smokers,8440.660306508937
+Mean charges smokers,32050.23183153285
+Smoking charges difference,23609.571525023912
+Smoking charges ratio,3.7971237637436506
+BMI Pearson non-smokers,0.08407651699889863
+BMI Pearson smokers,0.8064806070155406
+Mean charges non-smokers BMI < 30,7977.029520336653
+Mean charges non-smokers BMI >= 30,8855.531348680926
+Mean charges smokers BMI < 30,21363.217015968992
+Mean charges smokers BMI >= 30,41557.98983986207

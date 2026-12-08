@@ -1,0 +1,9 @@
+metric,value
+Observations,1338
+Variables,7
+Missing values,0
+Empty strings,0
+Duplicate records,1
+Invalid values,0
+Potential BMI outliers,9
+Potential charges outliers,139

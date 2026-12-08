@@ -1,0 +1,4 @@
+model,statistic,parameter,p.value,decision
+M1,112.59028476502493,3,3.0396809659805495e-24,Heteroskedasticity detected
+M2,121.57123246348108,8,1.5703556813581305e-22,Heteroskedasticity detected
+M3,10.103759239916126,9,0.34215084111614275,Not detected

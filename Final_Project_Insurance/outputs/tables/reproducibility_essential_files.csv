@@ -1,0 +1,17 @@
+file,exists,size_bytes,valid
+data/raw/insurance.csv,TRUE,55628,TRUE
+data/processed/clean_data.csv,TRUE,106252,TRUE
+outputs/tables/regression_models.rds,TRUE,330059,TRUE
+outputs/tables/diagnostics_summary.csv,TRUE,469,TRUE
+outputs/tables/robustness_models.rds,TRUE,942593,TRUE
+outputs/tables/robustness_coefficients.csv,TRUE,9610,TRUE
+outputs/tables/placebo_permutation_summary.csv,TRUE,312,TRUE
+outputs/tables/placebo_simulation_summary.csv,TRUE,433,TRUE
+outputs/tables/heterogeneity_results.csv,TRUE,2660,TRUE
+outputs/tables/heterogeneity_formal_tests.csv,TRUE,473,TRUE
+outputs/tables/final_hypotheses.csv,TRUE,927,TRUE
+outputs/tables/final_m3_coefficients.csv,TRUE,1577,TRUE
+outputs/tables/final_practical_effects.csv,TRUE,653,TRUE
+outputs/tables/final_replication_results.csv,TRUE,878,TRUE
+outputs/tables/final_robustness_summary.csv,TRUE,1192,TRUE
+outputs/figures/final_practical_effects.png,TRUE,158964,TRUE

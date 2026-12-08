@@ -1,0 +1,68 @@
+:root {
+    --report-primary: #17365d;
+    --report-secondary: #475569;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+h1, h2, h3, h4 {
+    color: var(--report-primary);
+    font-weight: 600;
+}
+
+h2 {
+    margin-top: 2rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid #dbe3ec;
+}
+
+.quarto-title .title {
+    font-size: 2.3rem;
+    line-height: 1.25;
+}
+
+.quarto-title .subtitle {
+    color: var(--report-secondary);
+}
+
+table {
+    font-size: 0.92rem;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+thead {
+    background-color: #eaf0f6;
+}
+
+figure {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+figcaption {
+    color: #64748b;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+blockquote {
+    border-left: 4px solid #17365d;
+    padding-left: 1rem;
+    color: #475569;
+}
+
+.source-note {
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+.result-highlight {
+    background-color: #f1f5f9;
+    border-left: 4px solid #17365d;
+    padding: 1rem;
+    margin: 1rem 0;
+}

@@ -1,0 +1,5 @@
+notebooks/
+outputs/
+data/
+.git/
+renv/

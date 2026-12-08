@@ -1,0 +1,2 @@
+permutations,observed_estimate,permutation_mean,permutation_sd,permutation_min,permutation_max,null_lower,null_upper,extreme_count,empirical_p_value
+5000,1443.0698383802962,-0.9205047744177706,65.69254773468883,-258.84830953950905,249.55873100654378,-125.63256647814995,129.96605128913146,0,1.999600079984003e-4

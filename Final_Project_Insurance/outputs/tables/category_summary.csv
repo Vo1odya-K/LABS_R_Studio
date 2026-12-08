@@ -1,0 +1,9 @@
+variable,category,count,percent
+region,northeast,324,24.22
+region,northwest,325,24.29
+region,southeast,364,27.2
+region,southwest,325,24.29
+sex,female,662,49.48
+sex,male,676,50.52
+smoker,no,1064,79.52
+smoker,yes,274,20.48

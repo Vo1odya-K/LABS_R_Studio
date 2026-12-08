@@ -1,0 +1,4 @@
+dimension,restrictions,observations,df_num,df_den,f_statistic,p_value,p_adjusted_holm,significant,significant_holm,conclusion
+Sex,1,1337,1,1319,0.005595565588707291,0.9403823894163201,1,FALSE,FALSE,No significant heterogeneity detected
+Age,2,1337,2,1307,1.848369314933379,0.15790522692123066,0.47371568076369197,FALSE,FALSE,No significant heterogeneity detected
+Region,3,1337,3,1309,0.6220186325940787,0.6007992321466078,1,FALSE,FALSE,No significant heterogeneity detected

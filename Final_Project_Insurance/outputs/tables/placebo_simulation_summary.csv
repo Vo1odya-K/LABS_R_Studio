@@ -1,0 +1,2 @@
+simulations,mean_estimate,median_estimate,sd_estimate,estimate_lower,estimate_upper,mean_p_value,significant_count,false_positive_rate,mean_interaction,sd_interaction,min_interaction,max_interaction,significant_interaction_rate
+1000,-7.750195729369778,-4.915409850565401,137.57327555948774,-285.4296844307007,255.3453016465894,0.48902803325770905,57,0.057,1443.0544605874297,1.5427526145812092,1434.780141159766,1450.8184376039756,1

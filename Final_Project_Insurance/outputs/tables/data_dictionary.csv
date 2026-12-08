@@ -1,0 +1,8 @@
+variable,type,description,unit,role
+age,numeric,Вік особи,Роки,Independent
+sex,character,Стать,Категорія,Control
+bmi,numeric,Індекс маси тіла,кг/м²,Independent
+children,numeric,Кількість дітей або утриманців,Особи,Control
+smoker,character,Статус куріння,Категорія,Independent
+region,character,Регіон проживання,Категорія,Control
+charges,numeric,Медичні страхові витрати,USD,Dependent

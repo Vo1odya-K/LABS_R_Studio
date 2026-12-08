@@ -1,0 +1,3 @@
+file,exists,size_bytes,md5,observations,variables
+data/raw/insurance.csv,TRUE,55628,d5364d06246fb4bfa4cc7d1ee89ebd0d,1338,7
+data/processed/clean_data.csv,TRUE,106252,15b4eea4c3a3e9133e2bcd786b5c206d,1337,10
